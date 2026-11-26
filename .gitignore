@@ -1,0 +1,16 @@
+/build*/
+/dev-runtime/
+__pycache__/
+*.pyc
+.DS_Store
+/dist/
+
+/logs/
+/reports/
+/research_notes/
+/.xode/
+/HANDOFF_*.md
+*.log
+hs_err_pid*
+replay_pid*
+/.kilo/
